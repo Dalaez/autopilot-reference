@@ -1,0 +1,15 @@
+# Seguridad - ¡NUNCA SUBIR ESTO!
+.env
+.env.local
+
+# Archivos de sistema y Python
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.vscode/
+.idea/
+
+# Artefactos temporales y dist de sindicación (Hito 7.4)
+dist/
+generated_content.json

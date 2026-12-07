@@ -1,0 +1,17 @@
+# Secrets & local env (NEVER commit)
+.env
+.env.local
+.linkedin_new_tokens.json
+
+# Python / pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS & build artifacts
+.DS_Store
+Thumbs.db
+dist/
+generated_content.json

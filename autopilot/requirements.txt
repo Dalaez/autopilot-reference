@@ -1,0 +1,9 @@
+pydantic>=2.0.0
+PyYAML>=6.0
+google-genai
+python-dotenv
+python-frontmatter
+requests
+Pillow
+tweepy
+pytest
